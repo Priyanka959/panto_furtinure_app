@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/panto-furniture/static/css/main.bdb50a39.css",
+    "main.js": "/panto-furniture/static/js/main.465877fb.js",
+    "static/js/453.f4eb65bc.chunk.js": "/panto-furniture/static/js/453.f4eb65bc.chunk.js",
+    "index.html": "/panto-furniture/index.html",
+    "main.bdb50a39.css.map": "/panto-furniture/static/css/main.bdb50a39.css.map",
+    "main.465877fb.js.map": "/panto-furniture/static/js/main.465877fb.js.map",
+    "453.f4eb65bc.chunk.js.map": "/panto-furniture/static/js/453.f4eb65bc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bdb50a39.css",
+    "static/js/main.465877fb.js"
+  ]
+}
