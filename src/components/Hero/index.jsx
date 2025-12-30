@@ -2,9 +2,9 @@ import React, { useState, useEffect } from 'react';
 import { FiSearch } from 'react-icons/fi';
 
 const bgImages = [
-  '/assets/hero1.jpeg',
-  '/assets/hero2.jpeg',
-  '/assets/hero3.jpeg',
+  process.env.PUBLIC_URL + '/assets/hero1.jpeg',
+  process.env.PUBLIC_URL + '/assets/hero2.jpeg',
+  process.env.PUBLIC_URL + '/assets/hero3.jpeg',
 ];
 
 const Hero = () => {

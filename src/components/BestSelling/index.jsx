@@ -6,28 +6,28 @@ const categories = ['Chair', 'Beds', 'Sofa', 'Lamp'];
 
 const products = {
   Chair: [
-    { id: 1, name: 'Sakarias Armchair', price: 392, rating: 5, image: '/assets/c1.jpeg' },
-    { id: 2, name: 'Baltsar Chair', price: 299, rating: 5, image: '/assets/c2.jpeg' },
-    { id: 3, name: 'Anjay Chair', price: 519, rating: 4, image: '/assets/c3.jpeg' },
-    { id: 4, name: 'Nyantuy Chair', price: 921, rating: 5, image: '/assets/c4.jpeg' },
+    { id: 1, name: 'Sakarias Armchair', price: 392, rating: 5, image: process.env.PUBLIC_URL + '/assets/c1.jpeg' },
+    { id: 2, name: 'Baltsar Chair', price: 299, rating: 5, image: process.env.PUBLIC_URL + '/assets/c2.jpeg' },
+    { id: 3, name: 'Anjay Chair', price: 519, rating: 4, image: process.env.PUBLIC_URL + '/assets/c3.jpeg' },
+    { id: 4, name: 'Nyantuy Chair', price: 921, rating: 5, image: process.env.PUBLIC_URL + '/assets/c4.jpeg' },
   ],
   Beds: [
-    { id: 5, name: 'Luxury King Bed', price: 1299, rating: 5, image: '/assets/b1.jpeg' },
-    { id: 6, name: 'Modern Queen Bed', price: 999, rating: 4, image: '/assets/b2.jpeg' },
-    { id: 7, name: 'Classic Double Bed', price: 799, rating: 5, image: '/assets/b3.jpeg' },
-    { id: 8, name: 'Minimalist Bed', price: 649, rating: 4, image: '/assets/b4.jpeg' },
+    { id: 5, name: 'Luxury King Bed', price: 1299, rating: 5, image: process.env.PUBLIC_URL + '/assets/b1.jpeg' },
+    { id: 6, name: 'Modern Queen Bed', price: 999, rating: 4, image: process.env.PUBLIC_URL + '/assets/b2.jpeg' },
+    { id: 7, name: 'Classic Double Bed', price: 799, rating: 5, image: process.env.PUBLIC_URL + '/assets/b3.jpeg' },
+    { id: 8, name: 'Minimalist Bed', price: 649, rating: 4, image: process.env.PUBLIC_URL + '/assets/b4.jpeg' },
   ],
   Sofa: [
-    { id: 9, name: 'Orange Modern Sofa', price: 1499, rating: 5, image: '/assets/s1.jpeg' },
-    { id: 10, name: 'Grey Sectional', price: 1899, rating: 5, image: '/assets/s2.jpeg' },
-    { id: 11, name: 'Velvet Loveseat', price: 899, rating: 4, image: '/assets/s3.jpeg' },
-    { id: 12, name: 'Leather Couch', price: 2199, rating: 5, image: '/assets/s4.jpeg' },
+    { id: 9, name: 'Orange Modern Sofa', price: 1499, rating: 5, image: process.env.PUBLIC_URL + '/assets/s1.jpeg' },
+    { id: 10, name: 'Grey Sectional', price: 1899, rating: 5, image: process.env.PUBLIC_URL + '/assets/s2.jpeg' },
+    { id: 11, name: 'Velvet Loveseat', price: 899, rating: 4, image: process.env.PUBLIC_URL + '/assets/s3.jpeg' },
+    { id: 12, name: 'Leather Couch', price: 2199, rating: 5, image: process.env.PUBLIC_URL + '/assets/s4.jpeg' },
   ],
   Lamp: [
-    { id: 13, name: 'Arc Floor Lamp', price: 199, rating: 5, image: '/assets/l1.jpeg' },
-    { id: 14, name: 'Table Lamp', price: 89, rating: 4, image: '/assets/l2.jpeg' },
-    { id: 15, name: 'Pendant Light', price: 149, rating: 5, image: '/assets/l3.jpeg' },
-    { id: 16, name: 'Desk Lamp', price: 69, rating: 4, image: '/assets/l4.jpeg' },
+    { id: 13, name: 'Arc Floor Lamp', price: 199, rating: 5, image: process.env.PUBLIC_URL + '/assets/l1.jpeg' },
+    { id: 14, name: 'Table Lamp', price: 89, rating: 4, image: process.env.PUBLIC_URL + '/assets/l2.jpeg' },
+    { id: 15, name: 'Pendant Light', price: 149, rating: 5, image: process.env.PUBLIC_URL + '/assets/l3.jpeg' },
+    { id: 16, name: 'Desk Lamp', price: 69, rating: 4, image: process.env.PUBLIC_URL + '/assets/l4.jpeg' },
   ],
 };
 

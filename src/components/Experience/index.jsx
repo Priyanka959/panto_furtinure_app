@@ -9,7 +9,7 @@ const Experience = () => {
         <div>
           <div className="aspect-[4/3] rounded-3xl overflow-hidden bg-light-gray">
             <img
-              src="/assets/s3.jpeg"
+              src={process.env.PUBLIC_URL + '/assets/s3.jpeg'}
               alt="Luxury furniture experience"
               className="w-full h-full object-cover"
               onError={(e) => {

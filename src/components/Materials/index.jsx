@@ -32,7 +32,7 @@ const Materials = () => {
         <div className="lg:col-span-2 order-1 lg:order-2 grid grid-cols-2 gap-4">
           <div className="row-span-2 rounded-2xl overflow-hidden bg-light-gray">
             <img
-              src="/assets/d1.jpeg"
+              src={process.env.PUBLIC_URL + '/assets/d1.jpeg'}
               alt="Premium materials"
               className="w-full h-full object-cover"
               onError={(e) => {
@@ -42,7 +42,7 @@ const Materials = () => {
           </div>
           <div className="rounded-2xl overflow-hidden bg-light-gray aspect-square">
             <img
-              src="/assets/d2.jpeg"
+              src={process.env.PUBLIC_URL + '/assets/d2.jpeg'}
               alt="Furniture crafting"
               className="w-full h-full object-cover"
               onError={(e) => {
@@ -52,7 +52,7 @@ const Materials = () => {
           </div>
           <div className="rounded-2xl overflow-hidden bg-light-gray aspect-square">
             <img
-              src="/assets/d3.jpeg"
+              src={process.env.PUBLIC_URL + '/assets/d3.jpeg'}
               alt="Interior design"
               className="w-full h-full object-cover"
               onError={(e) => {
